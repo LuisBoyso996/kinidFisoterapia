@@ -74,8 +74,6 @@ class SettingController extends Controller
     'social_links' => 'nullable|array',
     'social_links.facebook' => 'nullable|url',
     'social_links.instagram' => 'nullable|url',
-    'social_links.twitter' => 'nullable|url',
-    'social_links.youtube' => 'nullable|url',
     'logo_path' => 'image|mimes:jpg,jpeg,png,svg,webp|max:2048',
     
 ]);

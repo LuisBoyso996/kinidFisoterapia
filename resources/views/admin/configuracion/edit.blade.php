@@ -101,19 +101,7 @@
                             class="mt-1 block w-full rounded-md border border-gray-300 bg-white text-gray-900 shadow-sm">
                     </div>
 
-                    <div>
-                        <label for="twitter" class="text-sm text-gray-700">Twitter</label>
-                        <input type="text" name="social_links[twitter]" id="twitter"
-                            value="{{ old('social_links.twitter', $social['twitter'] ?? '') }}"
-                            class="mt-1 block w-full rounded-md border border-gray-300 bg-white text-gray-900 shadow-sm">
-                    </div>
-
-                    <div>
-                        <label for="youtube" class="text-sm text-gray-700">YouTube</label>
-                        <input type="text" name="social_links[youtube]" id="youtube"
-                            value="{{ old('social_links.youtube', $social['youtube'] ?? '') }}"
-                            class="mt-1 block w-full rounded-md border border-gray-300 bg-white text-gray-900 shadow-sm">
-                    </div>
+                   
                 </div>
             </div>
 

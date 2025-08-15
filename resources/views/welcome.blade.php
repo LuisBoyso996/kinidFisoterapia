@@ -133,7 +133,7 @@
         }
         
         .contact-section {
-            background: linear-gradient(135deg, var(--azul-cielo) 0%, var(--rosa) 100%);
+            background:  {{ $config->color_two ?? '#3fced3' }};
             color: white;
             padding: 5rem 0;
         }
@@ -251,7 +251,7 @@
 
                         <!-- Degradado overlay -->
                         <div class="position-absolute top-0 start-0 w-100 h-100"
-                            style="background: linear-gradient(to right, rgba(7, 94, 129, 0.8), rgba(128,0,128,0.8)); z-index: 1;">
+                            style="background: linear-gradient(to right, rgba(35, 128, 27, 0.8), rgba(12, 96, 145, 0.8)); z-index: 1;">
                         </div>
 
                         <!-- Texto -->
@@ -441,7 +441,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="mb-3 underline-purple"style="color: {{ $config->color_four ?? '#7e0d8d' }}">Contáctanos</h2>
+                    <h2 class="mb-3 underline-purple"style="color: {{ $config->color_four }}">Contáctanos</h2>
                     <p class="mb-4">Estamos aquí para responder tus preguntas y ayudarte en lo que necesites para el bienestar de tu pequeño.</p>
                     <div class="mb-4">
                         <div class="d-flex align-items-center mb-3">
@@ -458,11 +458,7 @@
                             <p class="mb-0">{{$config->email}}</p>
                         </div>
                     </div>
-                    <div class="social-icons">
-                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="text-white me-3"><i class="fab fa-whatsapp"></i></a>
-                    </div>
+                  
                 </div>
                 
                 <div class="col-lg-6">
@@ -580,14 +576,25 @@ document.getElementById('whatsappForm').addEventListener('submit', function(e) {
         </ul>
     </div>
 @endif
+
             <!-- Columna derecha: Redes Sociales -->
             <div class="col-md-4 mb-4 text-center">
   <h5 class="mb-3">Síguenos</h5>
-  <div>
-    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
-    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
-    <a href="#" class="text-white me-3"><i class="fab fa-whatsapp fa-lg"></i></a>
-  </div>
+
+<div>
+    @if(!empty($config->social_links['facebook']))
+        <a href="{{ $config->social_links['facebook'] }}" target="_blank" class="text-white me-3">
+            <i class="fab fa-facebook fa-lg"></i>
+        </a>
+    @endif
+
+    @if(!empty($config->social_links['instagram']))
+        <a href="{{ $config->social_links['instagram'] }}" target="_blank" class="text-white me-3">
+            <i class="fab fa-instagram fa-lg"></i>
+        </a>
+    @endif
+</div>
+
 </div>
 
         </div>
@@ -597,7 +604,7 @@ document.getElementById('whatsappForm').addEventListener('submit', function(e) {
         <div class="text-center">
     <p class="mb-0">
         © 2025 {{$config->site_name}}. Todos los derechos reservados. <br>
-        Desarrollado por <a  class="text-white fw-bold text-decoration-underline">WebSpark</a>
+        Desarrollado por <a  class="text-white fw-bold text-decoration-underline">JLMB</a>
     </p>
 </div>
     </div>
